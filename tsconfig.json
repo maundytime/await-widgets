@@ -1,0 +1,10 @@
+{
+	"compilerOptions": {
+		"strict": true,
+		"module": "ESNext",
+		"lib": ["ESNext"],
+		"jsx": "react-jsx",
+		"jsxImportSource": "await",
+		"types": ["@await-widget/runtime"]
+	}
+}

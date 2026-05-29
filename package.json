@@ -1,0 +1,13 @@
+{
+	"name": "await-widgets",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"test": "xo --fix '**/*.tsx' && tsc --noEmit"
+	},
+	"devDependencies": {
+		"@await-widget/runtime": "latest",
+		"typescript": "^6.0.3",
+		"xo": "^2.0.2"
+	}
+}
